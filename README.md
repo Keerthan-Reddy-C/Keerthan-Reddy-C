@@ -1,37 +1,24 @@
-\<!-- PROFILE README FOR Keerthan-Reddy-C -->
-
-\<div align="center">
 
 # Hey there, I'm Keerthan Reddy 👋
 
-### Aspiring Software Developer | CSE Student | Tech Enthusiast
+### 💻 Aspiring Software Developer | CSE Student | Tech Enthusiast
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Developer+%7C+Problem+Solver;Exploring+Machine+Learning;Building+Projects+That+Matter;Learning+Something+New+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Java+Developer+%7C+Problem+Solver;Exploring+Machine+Learning;Building+Projects+That+Matter;Learning+Something+New+Every+Day)" alt="Typing SVG" />
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Developer;Problem+Solver;Exploring+Machine+Learning;Building+Projects+That+Matter)
 
-\<br/>
-
-\<a href="[https://github.com/Keerthan-Reddy-C](https://github.com/Keerthan-Reddy-C)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/keerthanreddy-chappidi-4083aa372](https://www.linkedin.com/in/keerthanreddy-chappidi-4083aa372)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\<a href="[https://leetcode.com/u/Keerthan_Reddy_Chappidi/](https://leetcode.com/u/Keerthan_Reddy_Chappidi/)">
-&#x20; \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
-\</a>
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Keerthan-Reddy-C)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/keerthanreddy-chappidi-4083aa372)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Keerthan_Reddy_Chappidi/)
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science student passionate about technology and software development.
+- 🎓 Computer Science student passionate about technology.
 - 💻 Practicing Data Structures and Algorithms using Java.
-- 🧠 Exploring Machine Learning, Artificial Intelligence and optimization techniques.
-- 🚀 Interested in developing practical projects that solve real-world problems.
-- 📚 Always learning, experimenting and improving my coding skills.
-- 🤝 Open to collaboration, learning opportunities and interesting projects.
+- 🧠 Exploring Machine Learning and Artificial Intelligence.
+- 🚀 Interested in building real-world software solutions.
+- 📚 Always learning and improving my programming skills.
+- 🤝 Interested in collaborating on interesting projects.
 
 ---
 
@@ -39,15 +26,24 @@
 
 ### Programming Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=java,python,c,matlab](https://skillicons.dev/icons?i=java,python,c,matlab)"/> \</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=mathworks&logoColor=white)
 
 ### Web Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,flask](https://skillicons.dev/icons?i=html,css,js,flask)"/> \</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
 ### Tools & Technologies
 
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,mysql,linux](https://skillicons.dev/icons?i=git,github,vscode,mysql,linux)"/> \</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Areas of Interest
 
@@ -59,76 +55,50 @@
 
 ### 🏥 MediNexus AI
 
-An intelligent healthcare assistance and resource management project featuring emergency coordination, hospital management and optimized resource allocation.
+An intelligent healthcare assistance and resource management system featuring emergency coordination, hospital management and optimized resource allocation.
 
 ### 🌐 PCA-Based Network Congestion & Security Threat Detection
 
-A MATLAB/Python-based project that applies Principal Component Analysis to identify unusual network traffic patterns and detect potential congestion and security threats.
+A project using Principal Component Analysis to identify unusual network traffic patterns and detect potential congestion and security threats.
 
 ### 🖼️ Adaptive Image Compression
 
-An image compression project exploring PCA, SVM optimization, Conjugate Gradient methods and selective review techniques.
+An image compression project exploring PCA, SVM optimization and Conjugate Gradient methods.
 
 ### 🔍 Plagiarism Detector
 
-A Flask-based plagiarism detection application exploring text similarity algorithms and comparison techniques.
+A Flask-based application for detecting similarities between text documents using text similarity algorithms.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Keerthan-Reddy-C&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Keerthan-Reddy-C&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Keerthan-Reddy-C\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Keerthan-Reddy-C&layout=compact&theme=tokyonight&hide_border=true)
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Keerthan-Reddy-C&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Keerthan-Reddy-C\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>\<br/>
-
-\<img src="[https://streak-stats.demolab.com?user=Keerthan-Reddy-C&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Keerthan-Reddy-C\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=Keerthan-Reddy-C&theme=tokyonight&hide_border=true)
 
 ---
 
-## 🧩 LeetCode Progress
+## 🧩 LeetCode Profile
 
-\<div align="center">
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Keerthan_Reddy_Chappidi?theme=dark&font=Fira+Code&ext=heatmap)](https://leetcode.com/u/Keerthan_Reddy_Chappidi/)
 
-\<a href="[https://leetcode.com/u/Keerthan_Reddy_Chappidi/](https://leetcode.com/u/Keerthan_Reddy_Chappidi/)">
-&#x20; \<img src="[https://leetcard.jacoblin.cool/Keerthan_Reddy_Chappidi?theme=dark&font=Fira+Code&ext=heatmap](https://leetcard.jacoblin.cool/Keerthan_Reddy_Chappidi?theme=dark\&font=Fira+Code\&ext=heatmap)" alt="Keerthan's LeetCode Stats"/>
-\</a>
-
-\<br/>
-
-**Check out my LeetCode profile:**
-
-
-
-\</div>
+[![Visit LeetCode](https://img.shields.io/badge/Visit_My_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Keerthan_Reddy_Chappidi/)
 
 ---
 
-## 🤝 Let's Connect!
+## 🤝 Connect With Me
 
-I'm always interested in connecting with fellow developers, exploring new technologies and collaborating on exciting projects.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Keerthan-Reddy-C)
 
-\<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/keerthanreddy-chappidi-4083aa372)
 
-\<a href="[https://github.com/Keerthan-Reddy-C](https://github.com/Keerthan-Reddy-C)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/keerthanreddy-chappidi-4083aa372](https://www.linkedin.com/in/keerthanreddy-chappidi-4083aa372)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\<a href="[https://leetcode.com/u/Keerthan_Reddy_Chappidi/](https://leetcode.com/u/Keerthan_Reddy_Chappidi/)">
-&#x20; \<img src="[https://img.shields.io/badge/LeetCode-Follow-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Follow-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
-\</a>
+[![LeetCode](https://img.shields.io/badge/LeetCode-Follow-FFA116?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Keerthan_Reddy_Chappidi/)
 
-\<br/>\<br/>
+---
 
-### ⭐ Thanks for visiting my profile!
+⭐ **Thanks for visiting my profile!**
 
-*"Code. Learn. Build. Repeat."* 🚀
-
-\</div>
+*Code. Learn. Build. Repeat. 🚀*
