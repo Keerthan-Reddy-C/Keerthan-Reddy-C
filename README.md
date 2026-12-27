@@ -1,9 +1,9 @@
 
 # Hey there, I'm Keerthan Reddy 👋
 
-### 💻 Aspiring Software Developer | CSE Student | Tech Enthusiast
+### 💻 Aspiring Software Developer | CSE Student | Research Enthusiast
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Developer;Problem+Solver;Exploring+Machine+Learning;Building+Projects+That+Matter)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Developer;Problem+Solver;Machine+Learning+Enthusiast;Published+Research+Author)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Keerthan-Reddy-C)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/keerthanreddy-chappidi-4083aa372)
@@ -16,9 +16,9 @@
 - 🎓 Computer Science student passionate about technology.
 - 💻 Practicing Data Structures and Algorithms using Java.
 - 🧠 Exploring Machine Learning and Artificial Intelligence.
+- 📄 Published research author in IEEE Access.
 - 🚀 Interested in building real-world software solutions.
 - 📚 Always learning and improving my programming skills.
-- 🤝 Interested in collaborating on interesting projects.
 
 ---
 
@@ -45,9 +45,28 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Areas of Interest
+---
 
-`Data Structures & Algorithms` `Machine Learning` `Artificial Intelligence` `Software Development` `Problem Solving`
+## 📄 Research & Publications
+
+### SVD-Based Image Compression: A Comprehensive Survey of Methods, Metrics, Optimization Strategies, and Emerging Trends
+
+**Published in IEEE Access | 2026**
+
+**Authors:** Dhanush Naidu, Phanindra Varma, Keerthan Reddy, Reena Panwar
+
+This survey explores SVD-based image compression techniques, covering pure SVD, hybrid SVD-DCT and SVD-DWT methods, optimization-assisted approaches, and learning-assisted techniques. It also examines compression performance, image quality metrics, and emerging research directions.
+
+**Publication Details:**
+- Journal: IEEE Access
+- Volume: 14
+- Pages: 76526–76541
+- Year: 2026
+- DOI: 10.1109/ACCESS.2026.3694419
+
+[![IEEE Access](https://img.shields.io/badge/IEEE_Access-Research_Paper-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://doi.org/10.1109/ACCESS.2026.3694419)
+
+[**Read My Published Paper →**](https://doi.org/10.1109/ACCESS.2026.3694419)
 
 ---
 
@@ -73,9 +92,9 @@ A Flask-based application for detecting similarities between text documents usin
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Keerthan-Reddy-C&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Keerthan-Reddy-C&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Keerthan-Reddy-C&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Keerthan-Reddy-C&layout=compact&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Keerthan-Reddy-C&theme=tokyonight&hide_border=true)
 
@@ -101,4 +120,4 @@ A Flask-based application for detecting similarities between text documents usin
 
 ⭐ **Thanks for visiting my profile!**
 
-*Code. Learn. Build. Repeat. 🚀*
+*Code. Learn. Build. Research. Repeat. 🚀*
